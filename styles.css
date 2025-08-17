@@ -1,0 +1,54 @@
+body {
+    color: white;
+    background: black;
+    margin: 0px;
+    font-family: "Dancing Script", sans-serif;
+    margin-bottom: 100px;
+}
+
+header {
+
+    border-bottom: solid 2px rgb(212, 16, 16);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(212, 16, 16);
+}
+.chamada {
+    background: rgb(48, 0, 0);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 50px;
+  }
+p {
+    font-size: 30px;
+  }
+.categoria-videos {
+ display: flex;
+ overflow-x: auto;
+ gap: 10px;
+}
+.categoria {
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 50px;
+}
+.categoria-videos img {
+    opacity: 0.5;
+    height: 200px;
+}
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 1px solid rgb(243, 3, 3);
+}
+.categoria h2 {
+    color:rgb(212, 16, 16);
+}
